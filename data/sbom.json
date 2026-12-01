@@ -1,0 +1,8 @@
+{
+  "disclaimer": "Synthetic software dependency inventory for demonstration purposes.",
+  "components": [
+    {"name": "requests", "version": "2.19.0", "severity": "Critical"},
+    {"name": "numpy", "version": "1.26.0", "severity": "Medium"},
+    {"name": "scikit-learn", "version": "1.3.0", "severity": "High"}
+  ]
+}

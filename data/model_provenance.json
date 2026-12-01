@@ -1,0 +1,47 @@
+
+[
+  {
+    "model_id": "MDL-001",
+    "model_name": "AML Transaction Monitor",
+    "developer": "Meridian AI Systems",
+    "origin": "Internally developed synthetic model",
+    "approved_version": "2.1.0",
+    "deployed_version": "2.1.0",
+    "approved_artifact": "data/models/aml_model_v2_1.bin",
+    "deployed_artifact": "data/models/aml_model_v2_1.bin",
+    "approval_status": "APPROVED"
+  },
+  {
+    "model_id": "MDL-002",
+    "model_name": "Customer Risk Engine",
+    "developer": "Meridian AI Systems",
+    "origin": "Internally developed synthetic model",
+    "approved_version": "1.4.0",
+    "deployed_version": "1.5.0",
+    "approved_artifact": "data/models/customer_risk_v1_4.bin",
+    "deployed_artifact": "data/models/customer_risk_v1_5.bin",
+    "approval_status": "PENDING"
+  },
+  {
+    "model_id": "MDL-003",
+    "model_name": "Fraud Detection Engine",
+    "developer": "Meridian AI Systems",
+    "origin": "Internally developed synthetic model",
+    "approved_version": "3.0.0",
+    "deployed_version": "3.0.0",
+    "approved_artifact": "data/models/fraud_model_v3_0.bin",
+    "deployed_artifact": "data/models/fraud_model_v3_0.bin",
+    "approval_status": "APPROVED"
+  },
+  {
+    "model_id": "MDL-004",
+    "model_name": "Customer Onboarding AI",
+    "developer": "Meridian AI Systems",
+    "origin": "Internally developed synthetic model",
+    "approved_version": "1.2.0",
+    "deployed_version": "1.2.1",
+    "approved_artifact": "data/models/onboarding_v1_2.bin",
+    "deployed_artifact": "data/models/onboarding_v1_2_1.bin",
+    "approval_status": "PENDING"
+  }
+]
